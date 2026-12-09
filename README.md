@@ -1,5 +1,5 @@
 # 💫 About Me:
-👋 Hi, I’m Umang Arora  <br><br>🎓 Assistant Professor | Computer Science  <br>📚 Teaching Java, Machine Learning & Discrete Mathematics  <br>🔍 Aspiring Researcher in Machine Learning & Cybersecurity  <br><br>I enjoy breaking down complex CS concepts into simple, real-world examples.  <br>Currently balancing teaching, research preparation, and hands-on coding.  
+👋 Hi, I’m Umang Arora  <br><br>🎓 Assistant Professor | Computer Science  <br>📚 Teaching Java, Machine Learning & Data Structures  <br>🔍 Aspiring Researcher in Machine Learning & Cybersecurity  <br><br>I enjoy breaking down complex CS concepts into simple, real-world examples.  <br>Currently balancing teaching, research preparation, and hands-on coding.  
 
 
 ## 🌐 Socials:
